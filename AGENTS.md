@@ -20,6 +20,12 @@ This repository is a public brand and product-information surface.
 
 - credentials, cookies, tokens, private keys, private endpoints, user data, or
   live opportunity data;
+- any production source code, scanner code, website or backend files, workers,
+  deployment scripts, infrastructure definitions, configuration files,
+  dependency manifests, database schemas, patches, diffs, or internal program
+  repository mirrors;
+- source-code or configuration excerpts copied from the private production
+  project, even when placed inside a Markdown code block;
 - fabricated users, testimonials, rankings, search volume, traffic, results, or
   AI citations;
 - unsupported coverage, performance, latency, fee, price, or profit claims;
