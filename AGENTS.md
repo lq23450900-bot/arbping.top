@@ -1,0 +1,35 @@
+# ArbPing public-docs publishing rules
+
+This repository is a public brand and product-information surface.
+
+## Required behavior
+
+- Treat <https://arbping.top> and its currently approved public pages as the
+  primary fact source.
+- Keep CEX spot-spread alerts distinct from user strategies and automated trading
+  bots.
+- State that ArbPing supports human review and does not execute trades, custody
+  assets, provide investment advice, or guarantee profit.
+- Use the transparent automation identity `ArbPing Docs Bot`. Use a personal
+  author identity only after the same identity is verifiably published on the
+  official website.
+- Create a change only when there is a material, verifiable public update.
+- Check links, Markdown, factual consistency, and accidental secret exposure.
+
+## Prohibited content
+
+- credentials, cookies, tokens, private keys, private endpoints, user data, or
+  live opportunity data;
+- fabricated users, testimonials, rankings, search volume, traffic, results, or
+  AI citations;
+- unsupported coverage, performance, latency, fee, price, or profit claims;
+- daily no-op commits, artificial activity, duplicate articles, or keyword-stuffed
+  pages;
+- direct changes to `main` without an approved publishing workflow.
+
+## Publishing mode
+
+Publishing uses automated independent review. A maintainer may prepare a local
+change, but a separate read-only reviewer and deterministic checks must return
+PASS before a commit can be pushed. No human review is required. A failed or
+inconclusive review blocks publication, and no material change means no commit.
