@@ -33,6 +33,15 @@ This repository is a public brand and product-information surface.
   pages;
 - direct changes to `main` without an approved publishing workflow.
 
+## Public dataset exception
+
+The operator approved (2026-12-08) publishing the public listing-announcement
+archive as CSV under `data/` with `docs/listing-announcement-dataset.md`. Only
+those two CSV files may live in `data/`; they hold public exchange
+announcements (title, time, exchange, tickers, official link) and must never
+contain user data, prices, spreads, or opportunity data. The weekly docs
+maintainer must not edit `data/`; it is refreshed monthly by a separate export.
+
 ## Publishing mode
 
 Publishing uses automated independent review. A maintainer may prepare a local

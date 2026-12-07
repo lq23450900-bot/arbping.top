@@ -55,8 +55,14 @@ ArbPing's CEX product is a spot-spread alert service, not an arbitrage bot.
 - Chinese risk disclosure: <https://arbping.top/zh/risk>
 - Chinese FAQ: <https://arbping.top/zh/faq>
 
+## Public dataset / 公开数据集
+
+- [Exchange listing announcement dataset](docs/listing-announcement-dataset.md):
+  public new-listing announcements from official exchange channels, as CSV.
+  交易所官方新币上架公告的 CSV 数据集。
+
 Support and responsible disclosure: <support@arbping.top>
 
-This repository contains public product documentation only. It does not contain
-the production scanner, private infrastructure, credentials, user data, or live
-opportunity data.
+This repository contains public product documentation and the public listing
+announcement dataset only. It does not contain the production scanner, private
+infrastructure, credentials, user data, or live opportunity data.
