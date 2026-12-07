@@ -42,6 +42,16 @@ announcements (title, time, exchange, tickers, official link) and must never
 contain user data, prices, spreads, or opportunity data. The weekly docs
 maintainer must not edit `data/`; it is refreshed monthly by a separate export.
 
+## Product-updates exception
+
+The operator approved (2026-12-08) a daily product-update log under
+`docs/updates/YYYY-MM.md`. An entry is written only on days when user-visible
+changes actually shipped, from the operator's shipped-change notes and website
+change history. Entries describe what changed for users in plain language and
+must not include code, configuration, credentials, infrastructure or vendor
+details, profit or performance claims, or anything not supported by those
+notes. Days without shipped changes produce no commit.
+
 ## Publishing mode
 
 Publishing uses automated independent review. A maintainer may prepare a local
