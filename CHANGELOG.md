@@ -6,5 +6,8 @@ official website.
 
 ## Unreleased
 
+- Add the monthly product-update log under `docs/updates/`, starting with
+  `docs/updates/2026-12.md`.
+
 - Prepare the initial public ArbPing profile, CEX spot-alert explanation, and
   responsible-disclosure guidance for review.

@@ -47,6 +47,7 @@ ArbPing's CEX product is a spot-spread alert service, not an arbitrage bot.
 - Risk disclosure: <https://arbping.top/en/risk>
 - FAQ: <https://arbping.top/en/faq>
 - Public changelog: <https://arbping.top/en/changelog>
+- Product updates log: [docs/updates/](docs/updates/)
 - Chinese website: <https://arbping.top/zh>
 - Chinese CEX Scanner: <https://arbping.top/zh/products/cex-scanner>
 - Chinese DEX Scanner: <https://arbping.top/zh/products/dex-scanner>
