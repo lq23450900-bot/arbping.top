@@ -38,23 +38,46 @@ ArbPing's CEX product is a spot-spread alert service, not an arbitrage bot.
 
 ## Public sources
 
+Website and product pages:
+
 - Website: <https://arbping.top>
 - Products: <https://arbping.top/en/products>
 - CEX Scanner: <https://arbping.top/en/products/cex-scanner>
 - DEX Scanner: <https://arbping.top/en/products/dex-scanner>
-- Membership plans, including listing alerts: <https://arbping.top/en/pricing>
-- Methodology: <https://arbping.top/en/methodology>
+- Listing alerts: <https://arbping.top/en/products/listing-alerts>
+- Listing announcement radar (free archive): <https://arbping.top/en/listings>
+- Membership plans: <https://arbping.top/en/pricing>
+- Listing alert pricing: <https://arbping.top/en/pricing/listing-alerts>
+
+Reference pages:
+
+- About ArbPing: key facts, coverage and boundaries: <https://arbping.top/en/about>
+- CEX and DEX spread alert methodology: <https://arbping.top/en/methodology>
 - Risk disclosure: <https://arbping.top/en/risk>
+- Same ticker is not the same asset: <https://arbping.top/en/same-ticker>
+- Exchange deposit times by chain: <https://arbping.top/en/transfer-times>
+- Monthly listing announcement data: <https://arbping.top/en/listing-monthly>
 - FAQ: <https://arbping.top/en/faq>
 - Public changelog: <https://arbping.top/en/changelog>
 - Product updates log: [docs/updates/](docs/updates/)
-- Chinese website: <https://arbping.top/zh>
-- Chinese CEX Scanner: <https://arbping.top/zh/products/cex-scanner>
-- Chinese DEX Scanner: <https://arbping.top/zh/products/dex-scanner>
-- Chinese membership plans: <https://arbping.top/zh/pricing>
-- Chinese methodology: <https://arbping.top/zh/methodology>
-- Chinese risk disclosure: <https://arbping.top/zh/risk>
-- Chinese FAQ: <https://arbping.top/zh/faq>
+
+Chinese website / 中文网站:
+
+- 中文网站: <https://arbping.top/zh>
+- 产品总览: <https://arbping.top/zh/products>
+- 跨交易所现货套利提醒: <https://arbping.top/zh/products/cex-scanner>
+- 链上 DEX 与 CEX 套利提醒: <https://arbping.top/zh/products/dex-scanner>
+- 交易所上架公告自动提醒: <https://arbping.top/zh/products/listing-alerts>
+- 交易所上架公告雷达: <https://arbping.top/zh/listings>
+- 会员方案与价格: <https://arbping.top/zh/pricing>
+- 上架提醒价格与开通: <https://arbping.top/zh/pricing/listing-alerts>
+- 关于 ArbPing：核心事实、覆盖范围与服务边界: <https://arbping.top/zh/about>
+- CEX 与 DEX 价差提醒机制与核验方法: <https://arbping.top/zh/methodology>
+- 风险说明: <https://arbping.top/zh/risk>
+- 同名币风险：代码相同不等于资产相同: <https://arbping.top/zh/same-ticker>
+- 交易所充值到账时间表: <https://arbping.top/zh/transfer-times>
+- 上架公告数据月报: <https://arbping.top/zh/listing-monthly>
+- 常见问题: <https://arbping.top/zh/faq>
 
 ## Public dataset / 公开数据集
 
