@@ -6,6 +6,9 @@ official website.
 
 ## Unreleased
 
+- Complete the README public-source directory with the supported exchanges,
+  glossary, docs, contact, and legal pages listed in the public index.
+
 - Add the monthly product-update log under `docs/updates/`, starting with
   `docs/updates/2026-12.md`.
 

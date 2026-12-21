@@ -44,6 +44,7 @@ Website and product pages:
 - Products: <https://arbping.top/en/products>
 - CEX Scanner: <https://arbping.top/en/products/cex-scanner>
 - DEX Scanner: <https://arbping.top/en/products/dex-scanner>
+- Supported exchanges and transfer networks: <https://arbping.top/en/exchanges>
 - Listing alerts: <https://arbping.top/en/products/listing-alerts>
 - Listing announcement radar (free archive): <https://arbping.top/en/listings>
 - Membership plans: <https://arbping.top/en/pricing>
@@ -58,6 +59,12 @@ Reference pages:
 - Exchange deposit times by chain: <https://arbping.top/en/transfer-times>
 - Monthly listing announcement data: <https://arbping.top/en/listing-monthly>
 - FAQ: <https://arbping.top/en/faq>
+- Glossary: <https://arbping.top/en/glossary>
+- Docs: <https://arbping.top/en/docs>
+- Contact support: <https://arbping.top/en/contact>
+- Terms of service: <https://arbping.top/en/terms>
+- Privacy policy: <https://arbping.top/en/privacy>
+- Refunds and cancellation: <https://arbping.top/en/refund-cancellation>
 - Public changelog: <https://arbping.top/en/changelog>
 - Product updates log: [docs/updates/](docs/updates/)
 
@@ -67,6 +74,7 @@ Chinese website / 中文网站:
 - 产品总览: <https://arbping.top/zh/products>
 - 跨交易所现货套利提醒: <https://arbping.top/zh/products/cex-scanner>
 - 链上 DEX 与 CEX 套利提醒: <https://arbping.top/zh/products/dex-scanner>
+- 支持的现货交易所与转账网络: <https://arbping.top/zh/exchanges>
 - 交易所上架公告自动提醒: <https://arbping.top/zh/products/listing-alerts>
 - 交易所上架公告雷达: <https://arbping.top/zh/listings>
 - 会员方案与价格: <https://arbping.top/zh/pricing>
@@ -78,6 +86,13 @@ Chinese website / 中文网站:
 - 交易所充值到账时间表: <https://arbping.top/zh/transfer-times>
 - 上架公告数据月报: <https://arbping.top/zh/listing-monthly>
 - 常见问题: <https://arbping.top/zh/faq>
+- 术语表: <https://arbping.top/zh/glossary>
+- 文档: <https://arbping.top/zh/docs>
+- 联系支持: <https://arbping.top/zh/contact>
+- 服务条款: <https://arbping.top/zh/terms>
+- 隐私政策: <https://arbping.top/zh/privacy>
+- 退款与取消: <https://arbping.top/zh/refund-cancellation>
+- 更新日志: <https://arbping.top/zh/changelog>
 
 ## Public dataset / 公开数据集
 
